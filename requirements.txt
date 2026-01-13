@@ -1,0 +1,11 @@
+langgraph
+langchain 
+langsmith #tracking and evaluation of application in langgraph cloud
+python-dotenv
+langchain_groq
+langchain_tavily
+langchain_community
+#Activate with: source .venv/bin/activate
+ipykernel
+
+langgraph-cli[inmem]
